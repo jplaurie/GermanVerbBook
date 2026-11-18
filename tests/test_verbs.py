@@ -26,11 +26,11 @@ class VerbCatalogueTests(unittest.TestCase):
         cls.verbs = list(iter_verbs(cls.document))
 
     def test_expected_catalogue_size(self):
-        self.assertEqual(len(self.verbs), 635)
+        self.assertEqual(len(self.verbs), 737)
         compounds = sum(len(verb["separable_compounds"]) for verb in self.verbs)
         prepositional_uses = sum(len(verb["prepositional_uses"]) for verb in self.verbs)
-        self.assertEqual(compounds, 334)
-        self.assertEqual(prepositional_uses, 479)
+        self.assertEqual(compounds, 449)
+        self.assertEqual(prepositional_uses, 593)
 
     def test_every_conjugation_has_all_persons(self):
         for verb in self.verbs:
@@ -99,10 +99,10 @@ class VerbCatalogueTests(unittest.TestCase):
         expected = {
             # The stem changes, prefix placement and participles need separate
             # editorial checks; they cannot be inferred from spelling alone.
-            "festnehmen": ("nimmst fest", "nahm fest", "festgenommen"),
-            "festhalten": ("hältst fest", "hielt fest", "festgehalten"),
-            "freilassen": ("lässt frei", "ließ frei", "freigelassen"),
-            "vorschreiben": ("schreibst vor", "schrieb vor", "vorgeschrieben"),
+            "nehmen": ("nimmst", "nahm", "genommen"),
+            "halten": ("hältst", "hielt", "gehalten"),
+            "lassen": ("lässt", "ließ", "gelassen"),
+            "schreiben": ("schreibst", "schrieb", "geschrieben"),
             "übergeben": ("übergibst", "übergab", "übergeben"),
             "überreichen": ("überreichst", "überreichte", "überreicht"),
             "inhaftieren": ("inhaftierst", "inhaftierte", "inhaftiert"),
@@ -113,10 +113,29 @@ class VerbCatalogueTests(unittest.TestCase):
                 self.assertEqual(verb["conjugation"]["present"]["du"], present_du)
                 self.assertEqual(verb["conjugation"]["preterite"]["er_sie_es"], past_er)
                 self.assertEqual(verb["compound_tenses"]["perfect"]["form"], participle)
-        self.assertEqual(
-            by_lemma["sich anspannen"]["conjugation"]["imperative"]["du"],
-            "spann(e) (du) dich an!",
-        )
+        grouped = {
+            "antreiben": ("treiben", "an|treiben"),
+            "anspannen": ("spannen", "an|spannen"),
+            "sich anspannen": ("spannen", "sich an|spannen"),
+            "sich anstrengen": ("strengen", "sich an|strengen"),
+            "aufschreiben": ("schreiben", "auf|schreiben"),
+            "aushändigen": ("händigen", "aus|händigen"),
+            "festhalten": ("halten", "fest|halten"),
+            "festnehmen": ("nehmen", "fest|nehmen"),
+            "freilassen": ("lassen", "frei|lassen"),
+            "vorschreiben": ("schreiben", "vor|schreiben"),
+            "weitergeben": ("geben", "weiter|geben"),
+        }
+        for lemma, (base, split_form) in grouped.items():
+            with self.subTest(compound=lemma, base=base):
+                self.assertNotIn(lemma, by_lemma)
+                matches = [
+                    (verb["lemma"], compound["split_form"])
+                    for verb in self.verbs
+                    for compound in verb["separable_compounds"]
+                    if compound["lemma"] == lemma
+                ]
+                self.assertEqual(matches, [(base, split_form)])
         self.assertEqual(
             by_lemma["sich verabschieden"]["conjugation"]["present"]["ich"],
             "verabschiede mich",

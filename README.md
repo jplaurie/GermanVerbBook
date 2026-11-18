@@ -8,7 +8,7 @@ on practical verb usage.
 The book is an ongoing project. Corrections and constructive suggestions are
 welcome.
 
-All 635 verb tables are maintained as structured YAML records. The grammar chapters and visual design remain in LaTeX because
+All 737 verb tables are maintained as structured YAML records. The grammar chapters and visual design remain in LaTeX because
 prose and print layout are already expressed well there. The build pipeline is:
 
 ```text
@@ -112,8 +112,8 @@ stem's case government. The printed legend is in
 `verbs/introductions/table-convention.tex`; editorial decisions and references
 are recorded in [docs/verb-case-colours.md](docs/verb-case-colours.md).
 
-The two explanatory callout boxes remain in `verbs/introductions/`, just as
-the longer grammar prose remains in `grammar/`.
+The table-colour legend and table conventions remain in `verbs/introductions/`,
+while the longer grammar prose remains in `grammar/`.
 
 `scripts/import_existing_tex.py` records how the initial YAML data was
 migrated from the former handwritten `verbs/verb-list.tex`. It is retained as
@@ -121,3 +121,9 @@ migration history and is not part of the normal editing workflow.
 
 The November 2026 linguistic review and its validation scope are documented in
 [docs/verb-audit-2026-11.md](docs/verb-audit-2026-11.md).
+The later investigation and crime vocabulary additions are listed in
+[docs/investigation-verbs-2026-11.md](docs/investigation-verbs-2026-11.md).
+The subsequent everyday additions are listed in
+[docs/everyday-verb-additions-2026-11.md](docs/everyday-verb-additions-2026-11.md).
+The six-theme expansion and removal of the chapter 15 introductory boxes are
+recorded in [docs/six-theme-verb-additions-2026-11.md](docs/six-theme-verb-additions-2026-11.md).
