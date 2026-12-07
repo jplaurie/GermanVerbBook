@@ -8,7 +8,7 @@ on practical verb usage.
 The book is an ongoing project. Corrections and constructive suggestions are
 welcome.
 
-All 737 verb tables are maintained as structured YAML records. The grammar chapters and visual design remain in LaTeX because
+All 754 verb tables are maintained as structured YAML records. The grammar chapters and visual design remain in LaTeX because
 prose and print layout are already expressed well there. The build pipeline is:
 
 ```text
@@ -127,3 +127,5 @@ The subsequent everyday additions are listed in
 [docs/everyday-verb-additions-2026-11.md](docs/everyday-verb-additions-2026-11.md).
 The six-theme expansion and removal of the chapter 15 introductory boxes are
 recorded in [docs/six-theme-verb-additions-2026-11.md](docs/six-theme-verb-additions-2026-11.md).
+The December requested-verb review and related additions are recorded in
+[docs/requested-verb-additions-2026-12.md](docs/requested-verb-additions-2026-12.md).

@@ -26,11 +26,11 @@ class VerbCatalogueTests(unittest.TestCase):
         cls.verbs = list(iter_verbs(cls.document))
 
     def test_expected_catalogue_size(self):
-        self.assertEqual(len(self.verbs), 737)
+        self.assertEqual(len(self.verbs), 754)
         compounds = sum(len(verb["separable_compounds"]) for verb in self.verbs)
         prepositional_uses = sum(len(verb["prepositional_uses"]) for verb in self.verbs)
-        self.assertEqual(compounds, 449)
-        self.assertEqual(prepositional_uses, 593)
+        self.assertEqual(compounds, 509)
+        self.assertEqual(prepositional_uses, 608)
 
     def test_every_conjugation_has_all_persons(self):
         for verb in self.verbs:
@@ -149,6 +149,67 @@ class VerbCatalogueTests(unittest.TestCase):
             for tense in ("perfect", "pluperfect"):
                 with self.subTest(verb=lemma, tense=tense):
                     self.assertEqual(by_lemma[lemma]["compound_tenses"][tense]["form"], participle)
+
+    def test_requested_verb_case_and_auxiliary_distinctions(self):
+        by_lemma = {verb["lemma"]: verb for verb in self.verbs}
+        expected = {
+            "verlassen": ("verlässt", "verließ", "verlassen", "haben", "acc"),
+            "belassen": ("belässt", "beließ", "belassen", "haben", "acc"),
+            "überlassen": ("überlässt", "überließ", "überlassen", "haben", "accdat"),
+            "befahren": ("befährst", "befuhr", "befahren", "haben", "acc"),
+            "erwachen": ("erwachst", "erwachte", "erwacht", "sein", "default"),
+            "erbringen": ("erbringst", "erbrachte", "erbracht", "haben", "acc"),
+        }
+        for lemma, (present_du, past_er, participle, auxiliary, style) in expected.items():
+            verb = by_lemma[lemma]
+            with self.subTest(verb=lemma):
+                self.assertEqual(verb["conjugation"]["present"]["du"], present_du)
+                self.assertEqual(verb["conjugation"]["preterite"]["er_sie_es"], past_er)
+                self.assertEqual(verb["compound_tenses"]["perfect"]["form"], participle)
+                self.assertEqual(verb["grammar"]["auxiliaries"], [auxiliary])
+                self.assertEqual(verb["grammar"]["style"], style)
+        self.assertEqual(by_lemma["lehren"]["grammar"]["style"], "acc")
+        self.assertEqual(
+            by_lemma["lehren"]["prepositional_uses"][0]["patterns"][0]["government"],
+            ["accusative", "accusative"],
+        )
+        self.assertEqual(by_lemma["sich verfahren"]["grammar"]["auxiliaries"], ["haben"])
+        self.assertEqual(by_lemma["sich verfahren"]["conjugation"]["present"]["du"], "verfährst dich")
+        for tense in ("perfect", "future", "pluperfect"):
+            self.assertTrue(by_lemma["sich verfahren"]["compound_tenses"][tense]["reflexive"])
+
+    def test_requested_reflexive_and_separable_uses(self):
+        by_lemma = {verb["lemma"]: verb for verb in self.verbs}
+        expected = {
+            "beibringen": ("bringen", "bei|bringen"),
+            "sich beibringen": ("bringen", "sich bei|bringen"),
+            "sich vorstellen": ("sich stellen", "sich vor|stellen"),
+            "sich etwas vorstellen": ("sich stellen", "sich etwas vor|stellen"),
+            "miterleben": ("erleben", "mit|erleben"),
+            "nacherleben": ("erleben", "nach|erleben"),
+            "aufleben": ("leben", "auf|leben"),
+        }
+        for lemma, location in expected.items():
+            with self.subTest(compound=lemma):
+                self.assertNotIn(lemma, by_lemma)
+                matches = [
+                    (verb["lemma"], compound["split_form"])
+                    for verb in self.verbs
+                    for compound in verb["separable_compounds"]
+                    if compound["lemma"] == lemma
+                ]
+                self.assertEqual(matches, [location])
+        constructions = {
+            pattern["phrase"]: (pattern["government"], use["meaning"])
+            for use in by_lemma["sich stellen"]["prepositional_uses"]
+            for pattern in use["patterns"]
+        }
+        self.assertEqual(constructions["sich vorstellen"][0], ["accusative"])
+        self.assertIn("ich stelle mich vor", constructions["sich vorstellen"][1])
+        self.assertEqual(constructions["sich etwas vorstellen"][0], ["dative", "accusative"])
+        self.assertIn("ich stelle mir etwas vor", constructions["sich etwas vorstellen"][1])
+        aufleben = next(c for c in by_lemma["leben"]["separable_compounds"] if c["lemma"] == "aufleben")
+        self.assertIn("ist aufgelebt", aufleben["english"])
 
     def test_duplicate_headword_is_rejected(self):
         invalid = copy.deepcopy(self.document)

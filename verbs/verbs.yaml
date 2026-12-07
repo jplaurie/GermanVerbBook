@@ -294,6 +294,39 @@ chapters:
       - lemma: freilassen
         english: to release / set free
         split_form: frei|lassen
+      - lemma: ablassen
+        english: to drain / desist (von + Dat)
+        split_form: ab|lassen
+      - lemma: anlassen
+        english: to start an engine / leave on
+        split_form: an|lassen
+      - lemma: auflassen
+        english: to leave open (colloquial)
+        split_form: auf|lassen
+      - lemma: durchlassen
+        english: to let through
+        split_form: durch|lassen
+      - lemma: einlassen
+        english: to admit / let in
+        split_form: ein|lassen
+      - lemma: nachlassen
+        english: to diminish / ease off
+        split_form: nach|lassen
+      - lemma: weglassen
+        english: to omit / leave out
+        split_form: weg|lassen
+      - lemma: zurücklassen
+        english: to leave behind
+        split_form: zurück|lassen
+      - lemma: sich einlassen
+        english: to get involved (Akk; auf + Akk)
+        split_form: sich ein|lassen
+      - lemma: sich niederlassen
+        english: to settle (Akk; hat sich niedergelassen)
+        split_form: sich nieder|lassen
+      - lemma: sich auslassen
+        english: to vent / hold forth (Akk; über + Akk)
+        split_form: sich aus|lassen
       bottom_layout: stacked
 - title: Modal Verbs
   introduction: null
@@ -904,6 +937,49 @@ chapters:
           government:
           - dative
         meaning: to be located in
+      separable_compounds: []
+      bottom_layout: inline
+    - lemma: sich beleben
+      english: to become livelier / pick up
+      grammar:
+        type: regular
+        auxiliaries:
+        - haben
+        style: acc
+      conjugation:
+        present:
+          ich: belebe mich
+          du: belebst dich
+          er_sie_es: belebt sich
+          wir: beleben uns
+          ihr: belebt euch
+          sie_sie: beleben sich
+        preterite:
+          ich: belebte mich
+          du: belebtest dich
+          er_sie_es: belebte sich
+          wir: belebten uns
+          ihr: belebtet euch
+          sie_sie: belebten sich
+        subjunctive_ii: null
+        imperative: null
+      compound_tenses:
+        perfect:
+          auxiliaries:
+          - haben
+          reflexive: true
+          form: belebt
+        future:
+          auxiliaries:
+          - werden
+          reflexive: true
+          form: beleben
+        pluperfect:
+          auxiliaries:
+          - hatten
+          reflexive: true
+          form: belebt
+      prepositional_uses: []
       separable_compounds: []
       bottom_layout: inline
     - lemma: sich bemühen
@@ -3060,9 +3136,18 @@ chapters:
           - hatten
           reflexive: true
           form: gemerkt
-      prepositional_uses: []
-      separable_compounds: []
-      bottom_layout: inline
+      prepositional_uses:
+      - patterns:
+        - phrase: sich merken
+          government:
+          - dative
+          - accusative
+        meaning: to remember something (ich merke mir etwas)
+      separable_compounds:
+      - lemma: sich vormerken
+        english: to make a mental note (Dat + Akk)
+        split_form: sich vor|merken
+      bottom_layout: stacked
     - lemma: sich nähern
       english: to approach
       grammar:
@@ -3771,11 +3856,42 @@ chapters:
           government:
           - dative
         meaning: to surrender to (e.g. the police)
+      - patterns:
+        - phrase: sich vorstellen
+          government:
+          - accusative
+        meaning: to introduce oneself (ich stelle mich vor)
+      - patterns:
+        - phrase: sich etwas vorstellen
+          government:
+          - dative
+          - accusative
+        meaning: to imagine (ich stelle mir etwas vor; stell dir etwas vor!)
+      - patterns:
+        - phrase: sich etwas vorstellen unter
+          government:
+          - dative
+        meaning: to understand / picture something by a term
       separable_compounds:
       - lemma: sich vorstellen
         english: to introduce oneself
         split_form: sich vor|stellen
-      bottom_layout: inline
+      - lemma: sich etwas vorstellen
+        english: to imagine something (Dat + Akk)
+        split_form: sich etwas vor|stellen
+      - lemma: sich anstellen
+        english: to queue / make a fuss (Akk)
+        split_form: sich an|stellen
+      - lemma: sich aufstellen
+        english: to take up position (Akk)
+        split_form: sich auf|stellen
+      - lemma: sich einstellen
+        english: to prepare oneself (Akk; auf + Akk)
+        split_form: sich ein|stellen
+      - lemma: sich umstellen
+        english: to adjust (Akk; auf + Akk)
+        split_form: sich um|stellen
+      bottom_layout: stacked
     - lemma: sich teilen
       english: to share something
       grammar:
@@ -4250,6 +4366,53 @@ chapters:
           government:
           - dative
         meaning: to say goodbye to
+      separable_compounds: []
+      bottom_layout: inline
+    - lemma: sich verfahren
+      english: to get lost while driving
+      grammar:
+        type: irregular
+        auxiliaries:
+        - haben
+        style: acc
+      conjugation:
+        present:
+          ich: verfahre mich
+          du: verfährst dich
+          er_sie_es: verfährt sich
+          wir: verfahren uns
+          ihr: verfahrt euch
+          sie_sie: verfahren sich
+        preterite:
+          ich: verfuhr mich
+          du: verfuhrst dich
+          er_sie_es: verfuhr sich
+          wir: verfuhren uns
+          ihr: verfuhrt euch
+          sie_sie: verfuhren sich
+        subjunctive_ii: null
+        imperative:
+          du: verfahr(e) (du) dich nicht!
+          wir: verfahren wir uns nicht!
+          ihr: verfahrt (ihr) euch nicht!
+          formal: verfahren Sie sich nicht!
+      compound_tenses:
+        perfect:
+          auxiliaries:
+          - haben
+          reflexive: true
+          form: verfahren
+        future:
+          auxiliaries:
+          - werden
+          reflexive: true
+          form: verfahren
+        pluperfect:
+          auxiliaries:
+          - hatten
+          reflexive: true
+          form: verfahren
+      prepositional_uses: []
       separable_compounds: []
       bottom_layout: inline
     - lemma: sich vergnügen
@@ -6463,6 +6626,53 @@ chapters:
       prepositional_uses: []
       separable_compounds: []
       bottom_layout: inline
+    - lemma: befahren
+      english: to drive / travel on
+      grammar:
+        type: irregular
+        auxiliaries:
+        - haben
+        style: acc
+      conjugation:
+        present:
+          ich: befahre
+          du: befährst
+          er_sie_es: befährt
+          wir: befahren
+          ihr: befahrt
+          sie_sie: befahren
+        preterite:
+          ich: befuhr
+          du: befuhrst
+          er_sie_es: befuhr
+          wir: befuhren
+          ihr: befuhrt
+          sie_sie: befuhren
+        subjunctive_ii: null
+        imperative:
+          du: befahr(e) (du)!
+          wir: befahren wir!
+          ihr: befahrt (ihr)!
+          formal: befahren Sie!
+      compound_tenses:
+        perfect:
+          auxiliaries:
+          - haben
+          reflexive: false
+          form: befahren
+        future:
+          auxiliaries:
+          - werden
+          reflexive: false
+          form: befahren
+        pluperfect:
+          auxiliaries:
+          - hatten
+          reflexive: false
+          form: befahren
+      prepositional_uses: []
+      separable_compounds: []
+      bottom_layout: inline
     - lemma: befestigen
       english: to attach / fasten
       grammar:
@@ -7172,6 +7382,64 @@ chapters:
       prepositional_uses: []
       separable_compounds: []
       bottom_layout: inline
+    - lemma: belassen
+      english: to leave unchanged / keep
+      grammar:
+        type: irregular
+        auxiliaries:
+        - haben
+        style: acc
+      conjugation:
+        present:
+          ich: belasse
+          du: belässt
+          er_sie_es: belässt
+          wir: belassen
+          ihr: belasst
+          sie_sie: belassen
+        preterite:
+          ich: beließ
+          du: beließest
+          er_sie_es: beließ
+          wir: beließen
+          ihr: beließt
+          sie_sie: beließen
+        subjunctive_ii:
+          ich: beließe
+          du: beließest
+          er_sie_es: beließe
+          wir: beließen
+          ihr: beließet
+          sie_sie: beließen
+        imperative:
+          du: belass(e) (du)!
+          wir: belassen wir!
+          ihr: belasst (ihr)!
+          formal: belassen Sie!
+      compound_tenses:
+        perfect:
+          auxiliaries:
+          - haben
+          reflexive: false
+          form: belassen
+        future:
+          auxiliaries:
+          - werden
+          reflexive: false
+          form: belassen
+        pluperfect:
+          auxiliaries:
+          - hatten
+          reflexive: false
+          form: belassen
+      prepositional_uses:
+      - patterns:
+        - phrase: belassen bei
+          government:
+          - dative
+        meaning: to leave it at that (es dabei belassen)
+      separable_compounds: []
+      bottom_layout: inline
     - lemma: belasten
       english: to burden / to strain
       grammar:
@@ -7229,6 +7497,53 @@ chapters:
         meaning: to strain/burden through
       separable_compounds: []
       bottom_layout: inline
+    - lemma: beleben
+      english: to enliven / stimulate
+      grammar:
+        type: regular
+        auxiliaries:
+        - haben
+        style: acc
+      conjugation:
+        present:
+          ich: belebe
+          du: belebst
+          er_sie_es: belebt
+          wir: beleben
+          ihr: belebt
+          sie_sie: beleben
+        preterite:
+          ich: belebte
+          du: belebtest
+          er_sie_es: belebte
+          wir: belebten
+          ihr: belebtet
+          sie_sie: belebten
+        subjunctive_ii: null
+        imperative:
+          du: beleb(e) (du)!
+          wir: beleben wir!
+          ihr: belebt (ihr)!
+          formal: beleben Sie!
+      compound_tenses:
+        perfect:
+          auxiliaries:
+          - haben
+          reflexive: false
+          form: belebt
+        future:
+          auxiliaries:
+          - werden
+          reflexive: false
+          form: beleben
+        pluperfect:
+          auxiliaries:
+          - hatten
+          reflexive: false
+          form: belebt
+      prepositional_uses: []
+      separable_compounds: []
+      bottom_layout: inline
     - lemma: belegen
       english: to occupy / register / cover
       grammar:
@@ -7279,6 +7594,63 @@ chapters:
           government:
           - dative
         meaning: to cover with
+      separable_compounds: []
+      bottom_layout: inline
+    - lemma: belehren
+      english: to instruct / correct someone
+      grammar:
+        type: regular
+        auxiliaries:
+        - haben
+        style: acc
+      conjugation:
+        present:
+          ich: belehre
+          du: belehrst
+          er_sie_es: belehrt
+          wir: belehren
+          ihr: belehrt
+          sie_sie: belehren
+        preterite:
+          ich: belehrte
+          du: belehrtest
+          er_sie_es: belehrte
+          wir: belehrten
+          ihr: belehrtet
+          sie_sie: belehrten
+        subjunctive_ii: null
+        imperative:
+          du: belehr(e) (du)!
+          wir: belehren wir!
+          ihr: belehrt (ihr)!
+          formal: belehren Sie!
+      compound_tenses:
+        perfect:
+          auxiliaries:
+          - haben
+          reflexive: false
+          form: belehrt
+        future:
+          auxiliaries:
+          - werden
+          reflexive: false
+          form: belehren
+        pluperfect:
+          auxiliaries:
+          - hatten
+          reflexive: false
+          form: belehrt
+      prepositional_uses:
+      - patterns:
+        - phrase: belehren über
+          government:
+          - accusative
+        meaning: to instruct someone about something
+      - patterns:
+        - phrase: belehren
+          government:
+          - accusative
+        meaning: to instruct / correct someone
       separable_compounds: []
       bottom_layout: inline
     - lemma: beleidigen
@@ -9916,6 +10288,18 @@ chapters:
           government:
           - accusative
         meaning: to move into
+      - patterns:
+        - phrase: beibringen
+          government:
+          - dative
+          - accusative
+        meaning: to teach someone something (ich bringe dir Deutsch bei)
+      - patterns:
+        - phrase: sich beibringen
+          government:
+          - dative
+          - accusative
+        meaning: to teach oneself (ich bringe mir Deutsch bei)
       separable_compounds:
       - lemma: aufbringen
         english: to raise money / summon
@@ -9953,7 +10337,34 @@ chapters:
       - lemma: zurückbringen
         english: to bring back
         split_form: zurück|bringen
-      bottom_layout: inline
+      - lemma: abbringen
+        english: to dissuade (jdn. von + Dat)
+        split_form: ab|bringen
+      - lemma: anbringen
+        english: to attach / put up
+        split_form: an|bringen
+      - lemma: durchbringen
+        english: to get through / support financially
+        split_form: durch|bringen
+      - lemma: herausbringen
+        english: to publish / bring out
+        split_form: heraus|bringen
+      - lemma: hervorbringen
+        english: to produce / bring forth
+        split_form: hervor|bringen
+      - lemma: vorbringen
+        english: to put forward / raise an objection
+        split_form: vor|bringen
+      - lemma: weiterbringen
+        english: to help someone progress
+        split_form: weiter|bringen
+      - lemma: zusammenbringen
+        english: to bring together
+        split_form: zusammen|bringen
+      - lemma: sich beibringen
+        english: to teach oneself (Dat + Akk)
+        split_form: sich bei|bringen
+      bottom_layout: stacked
     - lemma: buchen
       english: to book / reserve
       grammar:
@@ -12119,8 +12530,55 @@ chapters:
         meaning: to ignite on / by
       separable_compounds: []
       bottom_layout: inline
+    - lemma: erbringen
+      english: to provide / produce (evidence, results)
+      grammar:
+        type: mixed
+        auxiliaries:
+        - haben
+        style: acc
+      conjugation:
+        present:
+          ich: erbringe
+          du: erbringst
+          er_sie_es: erbringt
+          wir: erbringen
+          ihr: erbringt
+          sie_sie: erbringen
+        preterite:
+          ich: erbrachte
+          du: erbrachtest
+          er_sie_es: erbrachte
+          wir: erbrachten
+          ihr: erbrachtet
+          sie_sie: erbrachten
+        subjunctive_ii: null
+        imperative:
+          du: erbring(e) (du)!
+          wir: erbringen wir!
+          ihr: erbringt (ihr)!
+          formal: erbringen Sie!
+      compound_tenses:
+        perfect:
+          auxiliaries:
+          - haben
+          reflexive: false
+          form: erbracht
+        future:
+          auxiliaries:
+          - werden
+          reflexive: false
+          form: erbringen
+        pluperfect:
+          auxiliaries:
+          - hatten
+          reflexive: false
+          form: erbracht
+      prepositional_uses: []
+      separable_compounds: []
+      bottom_layout: inline
     - lemma: erfahren
-      english: to experience
+      english: to find out / learn / experience
       grammar:
         type: irregular
         auxiliaries:
@@ -12163,7 +12621,17 @@ chapters:
           - hatten
           reflexive: false
           form: erfahren
-      prepositional_uses: []
+      prepositional_uses:
+      - patterns:
+        - phrase: erfahren von
+          government:
+          - dative
+        meaning: to hear / learn of something
+      - patterns:
+        - phrase: erfahren über
+          government:
+          - accusative
+        meaning: to find out about something
       separable_compounds: []
       bottom_layout: inline
     - lemma: erfinden
@@ -12794,7 +13262,13 @@ chapters:
           reflexive: false
           form: erlebt
       prepositional_uses: []
-      separable_compounds: []
+      separable_compounds:
+      - lemma: miterleben
+        english: to witness (hat miterlebt)
+        split_form: mit|erleben
+      - lemma: nacherleben
+        english: to relive (hat nacherlebt)
+        split_form: nach|erleben
       bottom_layout: inline
     - lemma: erledigen
       english: to complete / take care of
@@ -13574,6 +14048,53 @@ chapters:
         meaning: to create with
       separable_compounds: []
       bottom_layout: inline
+    - lemma: erwachen
+      english: to wake up / awaken
+      grammar:
+        type: regular
+        auxiliaries:
+        - sein
+        style: default
+      conjugation:
+        present:
+          ich: erwache
+          du: erwachst
+          er_sie_es: erwacht
+          wir: erwachen
+          ihr: erwacht
+          sie_sie: erwachen
+        preterite:
+          ich: erwachte
+          du: erwachtest
+          er_sie_es: erwachte
+          wir: erwachten
+          ihr: erwachtet
+          sie_sie: erwachten
+        subjunctive_ii: null
+        imperative:
+          du: erwach(e) (du)!
+          wir: erwachen wir!
+          ihr: erwacht (ihr)!
+          formal: erwachen Sie!
+      compound_tenses:
+        perfect:
+          auxiliaries:
+          - sein
+          reflexive: false
+          form: erwacht
+        future:
+          auxiliaries:
+          - werden
+          reflexive: false
+          form: erwachen
+        pluperfect:
+          auxiliaries:
+          - waren
+          reflexive: false
+          form: erwacht
+      prepositional_uses: []
+      separable_compounds: []
+      bottom_layout: inline
     - lemma: erwarten
       english: to expect
       grammar:
@@ -13625,6 +14146,56 @@ chapters:
           - dative
         meaning: to expect from
       separable_compounds: []
+      bottom_layout: inline
+    - lemma: erwecken
+      english: to awaken / arouse
+      grammar:
+        type: regular
+        auxiliaries:
+        - haben
+        style: acc
+      conjugation:
+        present:
+          ich: erwecke
+          du: erweckst
+          er_sie_es: erweckt
+          wir: erwecken
+          ihr: erweckt
+          sie_sie: erwecken
+        preterite:
+          ich: erweckte
+          du: erwecktest
+          er_sie_es: erweckte
+          wir: erweckten
+          ihr: erwecktet
+          sie_sie: erweckten
+        subjunctive_ii: null
+        imperative:
+          du: erweck(e) (du)!
+          wir: erwecken wir!
+          ihr: erweckt (ihr)!
+          formal: erwecken Sie!
+      compound_tenses:
+        perfect:
+          auxiliaries:
+          - haben
+          reflexive: false
+          form: erweckt
+        future:
+          auxiliaries:
+          - werden
+          reflexive: false
+          form: erwecken
+        pluperfect:
+          auxiliaries:
+          - hatten
+          reflexive: false
+          form: erweckt
+      prepositional_uses: []
+      separable_compounds:
+      - lemma: auferwecken
+        english: to raise from the dead (hat auferweckt)
+        split_form: auf|erwecken
       bottom_layout: inline
     - lemma: erweitern
       english: to expand
@@ -20266,8 +20837,56 @@ chapters:
           reflexive: false
           form: gekriegt
       prepositional_uses: []
-      separable_compounds: []
-      bottom_layout: inline
+      separable_compounds:
+      - lemma: abkriegen
+        english: to get a share / be hit (colloquial)
+        split_form: ab|kriegen
+      - lemma: ankriegen
+        english: to get switched on (colloquial)
+        split_form: an|kriegen
+      - lemma: aufkriegen
+        english: to get open (colloquial)
+        split_form: auf|kriegen
+      - lemma: auskriegen
+        english: to manage to take off (clothing; colloquial)
+        split_form: aus|kriegen
+      - lemma: durchkriegen
+        english: to get approved / get through (colloquial)
+        split_form: durch|kriegen
+      - lemma: herauskriegen
+        english: to find out (colloquial)
+        split_form: heraus|kriegen
+      - lemma: herkriegen
+        english: to obtain (colloquial)
+        split_form: her|kriegen
+      - lemma: hinkriegen
+        english: to manage / get done (colloquial)
+        split_form: hin|kriegen
+      - lemma: loskriegen
+        english: to get rid of (colloquial)
+        split_form: los|kriegen
+      - lemma: mitkriegen
+        english: to notice / catch (colloquial)
+        split_form: mit|kriegen
+      - lemma: unterkriegen
+        english: to wear down / defeat (colloquial)
+        split_form: unter|kriegen
+      - lemma: wegkriegen
+        english: to remove / get off (colloquial)
+        split_form: weg|kriegen
+      - lemma: zukriegen
+        english: to get closed (colloquial)
+        split_form: zu|kriegen
+      - lemma: zurückkriegen
+        english: to get back (colloquial)
+        split_form: zurück|kriegen
+      - lemma: zusammenkriegen
+        english: to gather / scrape together (colloquial)
+        split_form: zusammen|kriegen
+      - lemma: sich einkriegen
+        english: to calm down (Akk; colloquial)
+        split_form: sich ein|kriegen
+      bottom_layout: stacked
     - lemma: kritisieren
       english: to criticise
       grammar:
@@ -20992,8 +21611,32 @@ chapters:
           reflexive: false
           form: gelebt
       prepositional_uses: []
-      separable_compounds: []
-      bottom_layout: inline
+      separable_compounds:
+      - lemma: aufleben
+        english: to revive / perk up (ist aufgelebt)
+        split_form: auf|leben
+      - lemma: ausleben
+        english: to live out / indulge (Akk)
+        split_form: aus|leben
+      - lemma: fortleben
+        english: to live on in memory / a legacy
+        split_form: fort|leben
+      - lemma: vorleben
+        english: to exemplify by living (Dat + Akk)
+        split_form: vor|leben
+      - lemma: weiterleben
+        english: to continue living
+        split_form: weiter|leben
+      - lemma: zusammenleben
+        english: to live together
+        split_form: zusammen|leben
+      - lemma: sich einleben
+        english: to settle in (Akk)
+        split_form: sich ein|leben
+      - lemma: sich ausleben
+        english: to express oneself freely (Akk)
+        split_form: sich aus|leben
+      bottom_layout: stacked
     - lemma: legen
       english: to lay / put
       grammar:
@@ -21128,6 +21771,59 @@ chapters:
       - lemma: ablehnen
         english: to reject
         split_form: ab|lehnen
+      bottom_layout: inline
+    - lemma: lehren
+      english: to teach
+      grammar:
+        type: regular
+        auxiliaries:
+        - haben
+        style: acc
+      conjugation:
+        present:
+          ich: lehre
+          du: lehrst
+          er_sie_es: lehrt
+          wir: lehren
+          ihr: lehrt
+          sie_sie: lehren
+        preterite:
+          ich: lehrte
+          du: lehrtest
+          er_sie_es: lehrte
+          wir: lehrten
+          ihr: lehrtet
+          sie_sie: lehrten
+        subjunctive_ii: null
+        imperative:
+          du: lehr(e) (du)!
+          wir: lehren wir!
+          ihr: lehrt (ihr)!
+          formal: lehren Sie!
+      compound_tenses:
+        perfect:
+          auxiliaries:
+          - haben
+          reflexive: false
+          form: gelehrt
+        future:
+          auxiliaries:
+          - werden
+          reflexive: false
+          form: lehren
+        pluperfect:
+          auxiliaries:
+          - hatten
+          reflexive: false
+          form: gelehrt
+      prepositional_uses:
+      - patterns:
+        - phrase: lehren
+          government:
+          - accusative
+          - accusative
+        meaning: to teach someone something (jdn. etw. lehren)
+      separable_compounds: []
       bottom_layout: inline
     - lemma: leiden
       english: to suffer
@@ -22496,8 +23192,17 @@ chapters:
           reflexive: false
           form: gemerkt
       prepositional_uses: []
-      separable_compounds: []
-      bottom_layout: inline
+      separable_compounds:
+      - lemma: anmerken
+        english: to remark / notice in someone (Dat + Akk)
+        split_form: an|merken
+      - lemma: aufmerken
+        english: to pay attention
+        split_form: auf|merken
+      - lemma: vormerken
+        english: to note / reserve
+        split_form: vor|merken
+      bottom_layout: stacked
     - lemma: messen
       english: to measure
       grammar:
@@ -22637,6 +23342,54 @@ chapters:
           reflexive: false
           form: gemischt
       prepositional_uses: []
+      separable_compounds: []
+      bottom_layout: inline
+    - lemma: missen
+      english: to do without / miss (rare sense)
+      grammar:
+        type: regular
+        auxiliaries:
+        - haben
+        style: acc
+      conjugation:
+        present:
+          ich: misse
+          du: misst
+          er_sie_es: misst
+          wir: missen
+          ihr: misst
+          sie_sie: missen
+        preterite:
+          ich: misste
+          du: misstest
+          er_sie_es: misste
+          wir: missten
+          ihr: misstet
+          sie_sie: missten
+        subjunctive_ii: null
+        imperative: null
+      compound_tenses:
+        perfect:
+          auxiliaries:
+          - haben
+          reflexive: false
+          form: gemisst
+        future:
+          auxiliaries:
+          - werden
+          reflexive: false
+          form: missen
+        pluperfect:
+          auxiliaries:
+          - hatten
+          reflexive: false
+          form: gemisst
+      prepositional_uses:
+      - patterns:
+        - phrase: missen
+          government:
+          - accusative
+        meaning: to do without (usually nicht missen wollen)
       separable_compounds: []
       bottom_layout: inline
     - lemma: missverstehen
@@ -23575,6 +24328,15 @@ chapters:
       - lemma: zusammenpassen
         english: to match / go together
         split_form: zusammen|passen
+      - lemma: abpassen
+        english: to intercept / wait for the right moment
+        split_form: ab|passen
+      - lemma: einpassen
+        english: to fit into place
+        split_form: ein|passen
+      - lemma: sich anpassen
+        english: to adapt (Akk; an + Akk)
+        split_form: sich an|passen
       bottom_layout: inline
     - lemma: passieren
       english: to happen
@@ -32567,6 +33329,112 @@ chapters:
       prepositional_uses: []
       separable_compounds: []
       bottom_layout: inline
+    - lemma: überlassen
+      english: to leave / entrust to someone
+      grammar:
+        type: irregular
+        auxiliaries:
+        - haben
+        style: accdat
+      conjugation:
+        present:
+          ich: überlasse
+          du: überlässt
+          er_sie_es: überlässt
+          wir: überlassen
+          ihr: überlasst
+          sie_sie: überlassen
+        preterite:
+          ich: überließ
+          du: überließest
+          er_sie_es: überließ
+          wir: überließen
+          ihr: überließt
+          sie_sie: überließen
+        subjunctive_ii:
+          ich: überließe
+          du: überließest
+          er_sie_es: überließe
+          wir: überließen
+          ihr: überließet
+          sie_sie: überließen
+        imperative:
+          du: überlass(e) (du)!
+          wir: überlassen wir!
+          ihr: überlasst (ihr)!
+          formal: überlassen Sie!
+      compound_tenses:
+        perfect:
+          auxiliaries:
+          - haben
+          reflexive: false
+          form: überlassen
+        future:
+          auxiliaries:
+          - werden
+          reflexive: false
+          form: überlassen
+        pluperfect:
+          auxiliaries:
+          - hatten
+          reflexive: false
+          form: überlassen
+      prepositional_uses:
+      - patterns:
+        - phrase: überlassen
+          government:
+          - dative
+          - accusative
+        meaning: to leave / entrust something to someone
+      separable_compounds: []
+      bottom_layout: inline
+    - lemma: überleben
+      english: to survive / outlive
+      grammar:
+        type: regular
+        auxiliaries:
+        - haben
+        style: acc
+      conjugation:
+        present:
+          ich: überlebe
+          du: überlebst
+          er_sie_es: überlebt
+          wir: überleben
+          ihr: überlebt
+          sie_sie: überleben
+        preterite:
+          ich: überlebte
+          du: überlebtest
+          er_sie_es: überlebte
+          wir: überlebten
+          ihr: überlebtet
+          sie_sie: überlebten
+        subjunctive_ii: null
+        imperative:
+          du: überleb(e) (du)!
+          wir: überleben wir!
+          ihr: überlebt (ihr)!
+          formal: überleben Sie!
+      compound_tenses:
+        perfect:
+          auxiliaries:
+          - haben
+          reflexive: false
+          form: überlebt
+        future:
+          auxiliaries:
+          - werden
+          reflexive: false
+          form: überleben
+        pluperfect:
+          auxiliaries:
+          - hatten
+          reflexive: false
+          form: überlebt
+      prepositional_uses: []
+      separable_compounds: []
+      bottom_layout: inline
     - lemma: überlegen
       english: to think about
       grammar:
@@ -34570,6 +35438,53 @@ chapters:
       prepositional_uses: []
       separable_compounds: []
       bottom_layout: inline
+    - lemma: vergeuden
+      english: to squander / waste
+      grammar:
+        type: regular
+        auxiliaries:
+        - haben
+        style: acc
+      conjugation:
+        present:
+          ich: vergeude
+          du: vergeudest
+          er_sie_es: vergeudet
+          wir: vergeuden
+          ihr: vergeudet
+          sie_sie: vergeuden
+        preterite:
+          ich: vergeudete
+          du: vergeudetest
+          er_sie_es: vergeudete
+          wir: vergeudeten
+          ihr: vergeudetet
+          sie_sie: vergeudeten
+        subjunctive_ii: null
+        imperative:
+          du: vergeude (du)!
+          wir: vergeuden wir!
+          ihr: vergeudet (ihr)!
+          formal: vergeuden Sie!
+      compound_tenses:
+        perfect:
+          auxiliaries:
+          - haben
+          reflexive: false
+          form: vergeudet
+        future:
+          auxiliaries:
+          - werden
+          reflexive: false
+          form: vergeuden
+        pluperfect:
+          auxiliaries:
+          - hatten
+          reflexive: false
+          form: vergeudet
+      prepositional_uses: []
+      separable_compounds: []
+      bottom_layout: inline
     - lemma: vergleichen
       english: to compare
       grammar:
@@ -34966,6 +35881,111 @@ chapters:
       prepositional_uses: []
       separable_compounds: []
       bottom_layout: inline
+    - lemma: verlassen
+      english: to leave / abandon
+      grammar:
+        type: irregular
+        auxiliaries:
+        - haben
+        style: acc
+      conjugation:
+        present:
+          ich: verlasse
+          du: verlässt
+          er_sie_es: verlässt
+          wir: verlassen
+          ihr: verlasst
+          sie_sie: verlassen
+        preterite:
+          ich: verließ
+          du: verließest
+          er_sie_es: verließ
+          wir: verließen
+          ihr: verließt
+          sie_sie: verließen
+        subjunctive_ii:
+          ich: verließe
+          du: verließest
+          er_sie_es: verließe
+          wir: verließen
+          ihr: verließet
+          sie_sie: verließen
+        imperative:
+          du: verlass(e) (du)!
+          wir: verlassen wir!
+          ihr: verlasst (ihr)!
+          formal: verlassen Sie!
+      compound_tenses:
+        perfect:
+          auxiliaries:
+          - haben
+          reflexive: false
+          form: verlassen
+        future:
+          auxiliaries:
+          - werden
+          reflexive: false
+          form: verlassen
+        pluperfect:
+          auxiliaries:
+          - hatten
+          reflexive: false
+          form: verlassen
+      prepositional_uses:
+      - patterns:
+        - phrase: verlassen
+          government:
+          - accusative
+        meaning: to leave a place / abandon someone
+      separable_compounds: []
+      bottom_layout: inline
+    - lemma: verleben
+      english: to spend (time / a holiday)
+      grammar:
+        type: regular
+        auxiliaries:
+        - haben
+        style: acc
+      conjugation:
+        present:
+          ich: verlebe
+          du: verlebst
+          er_sie_es: verlebt
+          wir: verleben
+          ihr: verlebt
+          sie_sie: verleben
+        preterite:
+          ich: verlebte
+          du: verlebtest
+          er_sie_es: verlebte
+          wir: verlebten
+          ihr: verlebtet
+          sie_sie: verlebten
+        subjunctive_ii: null
+        imperative:
+          du: verleb(e) (du)!
+          wir: verleben wir!
+          ihr: verlebt (ihr)!
+          formal: verleben Sie!
+      compound_tenses:
+        perfect:
+          auxiliaries:
+          - haben
+          reflexive: false
+          form: verlebt
+        future:
+          auxiliaries:
+          - werden
+          reflexive: false
+          form: verleben
+        pluperfect:
+          auxiliaries:
+          - hatten
+          reflexive: false
+          form: verlebt
+      prepositional_uses: []
+      separable_compounds: []
+      bottom_layout: inline
     - lemma: verleihen
       english: to lend / award
       grammar:
@@ -35228,6 +36248,53 @@ chapters:
           - hatten
           reflexive: false
           form: vermieden
+      prepositional_uses: []
+      separable_compounds: []
+      bottom_layout: inline
+    - lemma: vermerken
+      english: to note / record
+      grammar:
+        type: regular
+        auxiliaries:
+        - haben
+        style: acc
+      conjugation:
+        present:
+          ich: vermerke
+          du: vermerkst
+          er_sie_es: vermerkt
+          wir: vermerken
+          ihr: vermerkt
+          sie_sie: vermerken
+        preterite:
+          ich: vermerkte
+          du: vermerktest
+          er_sie_es: vermerkte
+          wir: vermerkten
+          ihr: vermerktet
+          sie_sie: vermerkten
+        subjunctive_ii: null
+        imperative:
+          du: vermerk(e) (du)!
+          wir: vermerken wir!
+          ihr: vermerkt (ihr)!
+          formal: vermerken Sie!
+      compound_tenses:
+        perfect:
+          auxiliaries:
+          - haben
+          reflexive: false
+          form: vermerkt
+        future:
+          auxiliaries:
+          - werden
+          reflexive: false
+          form: vermerken
+        pluperfect:
+          auxiliaries:
+          - hatten
+          reflexive: false
+          form: vermerkt
       prepositional_uses: []
       separable_compounds: []
       bottom_layout: inline
@@ -37643,7 +38710,10 @@ chapters:
           reflexive: false
           form: geweckt
       prepositional_uses: []
-      separable_compounds: []
+      separable_compounds:
+      - lemma: aufwecken
+        english: to wake someone up
+        split_form: auf|wecken
       bottom_layout: inline
     - lemma: weinen
       english: to cry
